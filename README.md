@@ -57,3 +57,17 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+## 🌟 Propuesta de Valor: Inteligencia & Tiempo Real
+
+Omnicontrol no es solo un emisor de facturas; es un ecosistema **multifuncional** diseñado para la toma de decisiones inmediata:
+
+- **Integración con IA:** Motor de análisis predictivo para detectar anomalías en la facturación, sugerir clasificaciones de impuestos y optimizar la carga de datos mediante procesamiento de lenguaje natural.
+- **Operación en Tiempo Real:** Arquitectura orientada a eventos que permite el monitoreo constante de la salud del sistema y la sincronización instantánea con la DIAN (vía Factus).
+- **Multifuncionalidad:** Un solo núcleo para gestionar clientes, inventarios, y cumplimiento legal sin fricciones entre módulos.
+
+## 📅 Roadmap de Desarrollo
+
+1. **Fase 1 (Abril):** Core de Facturación (Integración API Factus).
+2. **Fase 2 (Mayo):** Implementación de Capa de IA para validación inteligente de datos.
+3. **Fase 3 (Lanzamiento):** Dashboard en tiempo real con alertas de cumplimiento.
